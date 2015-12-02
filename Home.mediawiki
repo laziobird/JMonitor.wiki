@@ -1,0 +1,37 @@
+Welcome to the JMonitor wiki!
+
+      本Wiki中的 APIs 负责人：蒋志伟(laziobird@gmail.com)
+
+    /**
+     * 拿到服务器当前所以监控值，json方式展示
+     * @return
+     */
+    public static JSONObject getRealResultJSON() {
+    }
+
+    /**
+     * 监控key 加1，监控时间
+     * @param key
+     * @param date
+     */
+    public static void add(String key, Long date) {
+    }
+    
+    /**
+     * set 某个key最新的监控值
+     * @param key
+     * @param count
+     */
+    public static void set(String key, Long count) {}
+    
+    
+
+    /**
+     * 监控值加1
+     * @param key
+     */
+    public static void add(String key) {}
+ 
+
+注释：
+> 
