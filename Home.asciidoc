@@ -30,5 +30,7 @@ Example:监控埋点
    Web服务:resources/JMonitor.jsp
    可以通过PUSH和PETCH方式推送数据到监控系统
    支持CACTI、ZABBIX等主流监控系统
+原理图:
 
+image::http://birdboy.cn/swebs/JM.jpg[监控原理图]
  
