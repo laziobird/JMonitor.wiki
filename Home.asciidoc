@@ -24,4 +24,8 @@ Welcome to the JMonitor wiki!
      * @param key
      */
     public static void add(String key) 
+
+
+Example:监控埋点
+   Web服务:JMonitor.jsp
  
