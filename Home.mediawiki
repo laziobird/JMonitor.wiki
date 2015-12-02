@@ -1,6 +1,6 @@
 Welcome to the JMonitor wiki!
 
-      本Wiki中的 APIs 负责人：蒋志伟(laziobird@gmail.com)
+本Wiki中的 APIs 负责人：蒋志伟(laziobird@gmail.com)
 
     /**
      * 拿到服务器当前所以监控值，json方式展示
@@ -22,8 +22,6 @@ Welcome to the JMonitor wiki!
      */
     public static void set(String key, Long count) {}
     
-    
-
     /**
      * 监控值加1
      * @param key
