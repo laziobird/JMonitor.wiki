@@ -31,7 +31,7 @@ Welcome to the JMonitor wiki!
  支持CACTI、ZABBIX等主流监控系统
  原理图:
 
-image::http://birdboy.cn/swebs/JM.jpg[监控原理图]
+image::http://www.birdboy.cn/swebs/JM.jpg[监控原理图]
  
 
 
